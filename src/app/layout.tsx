@@ -143,6 +143,24 @@ export default function RootLayout({
 
 
 
+        {/* Google Tag Manager: GTM-PDNR768N */}
+        <Script
+          id="gtm-pdnr768n-init"
+          strategy="beforeInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+            `,
+          }}
+        />
+        <Script
+          id="gtm-pdnr768n"
+          strategy="beforeInteractive"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-PDNR768N"
+        />
+
         {/* Anti-flash inline script to disable splash screen instantly on repeat visits before body paint */}
         <script
           dangerouslySetInnerHTML={{
